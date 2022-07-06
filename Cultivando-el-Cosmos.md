@@ -1,0 +1,3 @@
+Esquemas:
+ DHT11
+ 
